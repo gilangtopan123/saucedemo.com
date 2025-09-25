@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_LoginDDT</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>31dbf735-81d1-42e2-b901-ea4908f80598</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>a1ed3144-e5f5-4fe6-8789-45abb18d2380</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>a1ed3144-e5f5-4fe6-8789-45abb18d2380</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>username</value>
+      <variableId>57de23cb-3a82-441a-b108-6c8b07324f1e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>a1ed3144-e5f5-4fe6-8789-45abb18d2380</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>password</value>
+      <variableId>2fb7210c-481e-4ecc-a79d-1db85cd896bb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>a1ed3144-e5f5-4fe6-8789-45abb18d2380</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>expected_result</value>
+      <variableId>e7e34f4c-2d1c-42f1-93a8-2c9842805ee5</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>57de23cb-3a82-441a-b108-6c8b07324f1e</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>2fb7210c-481e-4ecc-a79d-1db85cd896bb</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e7e34f4c-2d1c-42f1-93a8-2c9842805ee5</id>
+      <masked>false</masked>
+      <name>expected</name>
+   </variable>
+</TestCaseEntity>
